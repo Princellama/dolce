@@ -1213,7 +1213,7 @@ const A = {
   delUpdate: async (el) => { if (!confirm('Delete this update?')) return; try { await api('DELETE', `/api/stays/${B().stay.id}/updates/${el.dataset.id}`); viewUpdates(); } catch (e) { fail(e); } },
   memberAdd: () => openForm({
     title: 'Add a person', submit: 'Add',
-    fields: [{ name: 'name', label: 'Name', placeholder: 'Kharis' }, { name: 'email', label: 'Email', type: 'email', required: true }, { name: 'phone', label: 'Phone (optional)', type: 'tel' },
+    fields: [{ name: 'name', label: 'Name', placeholder: 'Alex' }, { name: 'email', label: 'Email', type: 'email', required: true }, { name: 'phone', label: 'Phone (optional)', type: 'tel' },
       { name: 'role', label: 'Role', type: 'select', options: [['sitter', 'Sitter: sees everything, checks things off'], ['owner', 'Owner: can also edit and gets the evening report']] },
       { name: 'send_invite', label: 'Email them an invite now', type: 'checkbox', value: true }],
     onSubmit: async (v) => {

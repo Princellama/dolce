@@ -68,7 +68,7 @@ async function seedMilli(admins) {
     'Dolce, Twinzy, Spicy, Miss Cutie Pie',
     'Whenever you get home',
     "Take Dolce out to pee on the grass by the light pole out front.\nGive her fresh water. She'll want a drink.\nIf she snorts later, she usually needs to go out again.",
-    'Thank you so much, Kharis! Call or text us anytime.',
+    'Thank you so much! Call or text us anytime.',
   ]);
   const S = stay.id;
   const dog = await addSection(S, 'dog', 'Dolce',
@@ -154,8 +154,6 @@ async function seedMilli(admins) {
   await q(`INSERT INTO contacts (stay_id,name,role,phone,address,notes,emergency,sort) VALUES
     ($1,'Aloha Affordable Vet','Vet','808-445-3624','98-199 Kamehameha Hwy, Ste F2, Aiea, HI 96701','Appointments are booked online. Milli will reimburse you.',true,1),
     ($1,'Blue Cross Animal Hospital','Vet','808-593-2532','1318 Kapiolani Blvd, Honolulu, HI 96814','Call first to ask if they will take a walk-in. Milli will reimburse you.',true,2),
-    ($1,'Milli Lumanta','Owner','808-722-4369','','Away Oct 2–20 in Japan and Korea, which are 19 hours ahead of Hawaii. Call or text anytime.',false,3),
-    ($1,'Reggie Lumanta','Owner','808-308-8758','','Traveling with Milli.',false,4),
     ($1,'Mama Luci','Family','','','If you can''t be there by 3 PM, give her Dolce''s dinner and let her know your schedule.',false,5)`, [S]);
 
   if (admins[0]) {
